@@ -17,7 +17,7 @@ One small neural network that runs every traffic light in a city grid. Trained o
 | Project | What it is | Built with |
 |---|---|---|
 | [Blood Cell Classification](https://github.com/Jettgal09/Blood-Cell-Classification-VGG16) | Identifies four white blood cell types from microscope images | PyTorch, VGG16 |
-| [Smart Tunnel Explorer Bot](https://github.com/Jettgal09/smart-tunnel-explorer-bot) | Autonomous inspection robot. 1st Prize, Tech Hunt, IIT Mandi | ESP8266, C++, Blynk |
+| [Smart Tunnel Explorer Bot](https://github.com/Jettgal09/smart-tunnel-explorer-bot) | Autonomous inspection robot | ESP8266, C++, Blynk |
 | [RL Traffic Control](https://github.com/Jettgal09/rl-traffic-control) | My first traffic agent, and the audit that led to GridFlow-RL | Stable-Baselines3, Gymnasium |
 | [Smart Medicine Tracker](https://github.com/Jettgal09/smart-medicine-tracker) | Desktop app for medicine stock and low-stock alerts | Java, Swing, SQLite |
 | [Smart Traffic System](https://github.com/Jettgal09/smart-traffic-system) | Sensor-driven traffic signal with an emergency override | Arduino, C++ |
