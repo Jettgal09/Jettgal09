@@ -2,7 +2,7 @@
 
 Final-year Computer Science student at Shri Mata Vaishno Devi University, India. I build machine learning systems, then test hard whether they really work.
 
-**Looking for a 6-month internship in machine learning, data or software. Available now.**
+**Open to AI/ML roles and internships, remote or on site. Graduating May 2027.**
 
 ## Featured: [GridFlow-RL](https://github.com/Jettgal09/GridFlow-RL)
 One small neural network that runs every traffic light in a city grid. Trained on small grids, it works on larger ones it has never seen.
