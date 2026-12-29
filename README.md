@@ -9,9 +9,10 @@ One small neural network that runs every traffic light in a city grid. Trained o
 
 [![GridFlow-RL demo](https://raw.githubusercontent.com/Jettgal09/GridFlow-RL/main/docs/demo_incident.gif)](https://github.com/Jettgal09/GridFlow-RL)
 
-- **37.5 s** average wait per car, against **46.7 s** for the best classical controller
-- Tested on 4 grid sizes, 6 traffic scenarios and 10 held-out seeds
-- Includes what did not work
+- **5–6% less waiting** than a well-tuned actuated controller, confirmed on two separate test sets
+- **53% less waiting** than fixed-time signals, and **10–13% less** around accidents
+- Trained on 2×2 and 3×3 grids, then run unchanged on 4×4 and 6×6
+- Reports where it loses, too
 
 ## More projects
 | Project | What it is | Built with |
